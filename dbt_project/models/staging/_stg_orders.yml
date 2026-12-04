@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Cleaned order lines. One row per order line."
+    columns:
+      - name: order_item_id
+        description: "Primary key"
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        data_tests:
+          - not_null
+      - name: order_ts
+        data_tests:
+          - not_null
+      - name: shipping_mode
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Standard Class', 'Second Class', 'First Class', 'Same Day']
