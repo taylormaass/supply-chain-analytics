@@ -115,4 +115,4 @@ python scripts/export_gold.py     # exports gold tables to Parquet for Power BI
 - Translate the remaining Spanish destination country names with a dbt seed table, enabling map visuals.
 
 ## About Me
-Taylor Maass · B.S. Business Data Analytics, Arizona State University (W. P. Carey) · [LinkedIn](https://www.linkedin.com/in/taylormaass)
+Taylor Maass · B.S. Business Data Analytics, Arizona State University (W. P. Carey)
