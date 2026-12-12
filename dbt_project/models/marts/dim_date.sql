@@ -20,6 +20,7 @@ select
     month(date_day)                               as month,
     monthname(date_day)                           as month_name,
     strftime(date_day, '%Y-%m')                   as year_month,
+    date_trunc('month', date_day)::date           as month_start,
     dayname(date_day)                             as day_name,
     dayofweek(date_day) in (0, 6)                 as is_weekend
 from spine
